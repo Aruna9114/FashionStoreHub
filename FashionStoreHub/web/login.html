@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login | Fashion Store Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="auth">
+  <section class="auth-art">
+    <a class="logo" href="index.html" style="color:#fff;margin-bottom:40px"><span class="logo-mark">FS</span><span>Fashion Store Hub</span></a>
+    <h1>Welcome back to your style.</h1>
+    <p>Login to see your cart, wishlist, Hub Coins and live order tracking.</p>
+    <div class="floaters" id="floaters"></div>
+  </section>
+  <section class="auth-form">
+    <form id="login-form" novalidate>
+      <h2>Login</h2>
+      <p class="muted" style="margin-bottom:22px">Enter your email and password.</p>
+      <div class="form-error hide" id="form-error"></div>
+      <div class="field"><label for="email">Email</label><input id="email" type="email" placeholder="you@example.com" autocomplete="email" required></div>
+      <div class="field"><label for="password">Password</label>
+        <div class="pw-wrap"><input id="password" type="password" placeholder="Your password" autocomplete="current-password" required><button type="button" id="show-pw">Show</button></div>
+      </div>
+      <button class="btn btn-primary btn-block" id="submit-btn" type="submit">Login</button>
+      <p class="alt">New to Fashion Store Hub? <a id="reg-link" href="register.html">Create an account</a></p>
+    </form>
+  </section>
+</main>
+<script src="js/app.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>

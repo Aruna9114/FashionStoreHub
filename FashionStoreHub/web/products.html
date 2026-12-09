@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop | Fashion Store Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="container">
+  <h1 class="page-title" id="title">All products</h1>
+  <div class="shop">
+    <aside class="filters card" id="filters">
+      <h4>Category</h4><div id="f-cats"></div>
+      <h4>Price</h4>
+      <div id="f-price"></div>
+      <h4>Offers</h4>
+      <label><input type="checkbox" id="f-flash"> Flash deals only</label>
+      <button class="btn btn-ghost btn-sm btn-block" id="clear" style="margin-top:14px">Clear filters</button>
+    </aside>
+    <section>
+      <div class="toolbar">
+        <div><button class="btn btn-ghost btn-sm filter-toggle" id="ftoggle">Filters</button> <span class="muted" id="count"></span></div>
+        <select id="sort" aria-label="Sort products">
+          <option value="popular">Sort: Popular</option>
+          <option value="price_asc">Price: Low to high</option>
+          <option value="price_desc">Price: High to low</option>
+          <option value="discount">Biggest discount</option>
+          <option value="rating">Best rated</option>
+          <option value="new">Newest first</option>
+        </select>
+      </div>
+      <div class="grid" id="list"></div>
+    </section>
+  </div>
+</main>
+<script src="js/app.js"></script>
+<script src="js/products.js"></script>
+</body>
+</html>

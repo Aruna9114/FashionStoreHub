@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create account | Fashion Store Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="auth">
+  <section class="auth-art">
+    <a class="logo" href="index.html" style="color:#fff;margin-bottom:40px"><span class="logo-mark">FS</span><span>Fashion Store Hub</span></a>
+    <h1>Join and get 100 Hub Coins.</h1>
+    <p>Every new account starts with 100 coins (worth ₹100). Earn more on each order and use them to pay.</p>
+    <div class="floaters" id="floaters"></div>
+  </section>
+  <section class="auth-form">
+    <form id="register-form" novalidate>
+      <h2>Create account</h2>
+      <p class="muted" style="margin-bottom:22px">It takes less than a minute.</p>
+      <div class="form-error hide" id="form-error"></div>
+      <div class="field"><label for="name">Full name</label><input id="name" type="text" placeholder="Your full name" autocomplete="name"><div class="error" data-for="name"></div></div>
+      <div class="field"><label for="email">Email</label><input id="email" type="email" placeholder="you@example.com" autocomplete="email"><div class="error" data-for="email"></div></div>
+      <div class="field"><label for="phone">Mobile number</label><input id="phone" type="tel" maxlength="10" placeholder="10-digit mobile number" autocomplete="tel"><div class="error" data-for="phone"></div></div>
+      <div class="row2">
+        <div class="field"><label for="password">Password</label><input id="password" type="password" placeholder="At least 6 characters" autocomplete="new-password"><div class="error" data-for="password"></div></div>
+        <div class="field"><label for="confirm">Confirm password</label><input id="confirm" type="password" placeholder="Type it again" autocomplete="new-password"><div class="error" data-for="confirm"></div></div>
+      </div>
+      <button class="btn btn-primary btn-block" id="submit-btn" type="submit">Create account</button>
+      <p class="alt">Already have an account? <a href="login.html">Login</a></p>
+    </form>
+  </section>
+</main>
+<script src="js/app.js"></script>
+<script src="js/register.js"></script>
+</body>
+</html>
